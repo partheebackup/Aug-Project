@@ -1,0 +1,7 @@
+-- Sample Data for Mobile Recharge Management System
+-- Run this after the main schema to populate with test data
+
+-- Sample Clients
+INSERT INTO clients (`id`, `client_name`, `contact_person`, `email`, `phone`, `address`, `city`, `state`, `pincode`, `gstin`, `billing_cycle`, `next_billing_month`, `status`, `created_at`, `updated_at`) VALUES (1, 'Sri Ganesh Agencies', 'Karuppusamy', 'sriganeshpoy94@gmail.com', '9842290149', 'New Scheme Road', 'Pollachi', 'Tamil Nadu', '642001', '33AAJFG4022B1Z4', 'quarterly', '2025-09-30 18:30:00', 'active', '2025-07-27 13:43:46', '2025-07-27 17:39:34');
+INSERT INTO clients (`id`, `client_name`, `contact_person`, `email`, `phone`, `address`, `city`, `state`, `pincode`, `gstin`, `billing_cycle`, `next_billing_month`, `status`, `created_at`, `updated_at`) VALUES (2, 'PSG Coir Products', 'Priya', 'psgmerchant@gmail.com', '9047050053', 'SF 172/1b 3/3 Kallaipalayanpudur Makkinampatti Po', 'Pollachi', 'Tamil Nadu', '642003', '33AHQPD7694A1ZB', 'quarterly', '2025-07-31 18:30:00', 'active', '2025-07-27 13:43:46', '2025-07-27 17:39:20');
+INSERT INTO clients (`id`, `client_name`, `contact_person`, `email`, `phone`, `address`, `city`, `state`, `pincode`, `gstin`, `billing_cycle`, `next_billing_month`, `status`, `created_at`, `updated_at`) VALUES (3, 'Hotel New Arul Jothi', 'Soloman', 'chandru88.rmp@gmail.com', '9443291351', 'Near State Bank, Sethumadai Road', 'Anaimalai', 'Tamil Nadu', '642104', '33CDSPS5910E1ZD', 'quarterly', '2025-09-30 18:30:00', 'active', '2025-07-27 13:43:46', '2025-07-27 17:39:04');

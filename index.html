@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Web App</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header/Title Bar -->
+        <header class="header">
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1 class="app-title">Modern Web App</h1>
+            </div>
+            <div class="header-right">
+                <div class="user-profile">
+                    <i class="fas fa-user-circle"></i>
+                    <span>User</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-layout">
+            <!-- Sidebar -->
+            <aside class="sidebar" id="sidebar">
+                <nav class="sidebar-nav">
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link active" data-module="dashboard">
+                                <i class="fas fa-home"></i>
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-module="analytics">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Analytics</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-module="users">
+                                <i class="fas fa-users"></i>
+                                <span>Users</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-module="settings">
+                                <i class="fas fa-cog"></i>
+                                <span>Settings</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-module="projects">
+                                <i class="fas fa-folder"></i>
+                                <span>Projects</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+                <div class="content-wrapper">
+                    <!-- Dashboard Module -->
+                    <div class="module active" id="dashboard">
+                        <div class="module-header">
+                            <h2>Dashboard</h2>
+                            <p>Welcome to your dashboard overview</p>
+                        </div>
+                        <div class="cards-grid">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3>Total Users</h3>
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="card-content">
+                                    <div class="stat-number">1,234</div>
+                                    <div class="stat-change positive">+12% from last month</div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3>Revenue</h3>
+                                    <i class="fas fa-dollar-sign"></i>
+                                </div>
+                                <div class="card-content">
+                                    <div class="stat-number">$45,678</div>
+                                    <div class="stat-change positive">+8% from last month</div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3>Projects</h3>
+                                    <i class="fas fa-folder"></i>
+                                </div>
+                                <div class="card-content">
+                                    <div class="stat-number">42</div>
+                                    <div class="stat-change neutral">No change</div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3>Tasks Completed</h3>
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="card-content">
+                                    <div class="stat-number">89%</div>
+                                    <div class="stat-change positive">+5% from last week</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Analytics Module -->
+                    <div class="module" id="analytics">
+                        <div class="module-header">
+                            <h2>Analytics</h2>
+                            <p>View detailed analytics and reports</p>
+                        </div>
+                        <div class="content-section">
+                            <div class="chart-placeholder">
+                                <i class="fas fa-chart-line"></i>
+                                <h3>Analytics Dashboard</h3>
+                                <p>Interactive charts and graphs would be displayed here</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Users Module -->
+                    <div class="module" id="users">
+                        <div class="module-header">
+                            <h2>Users</h2>
+                            <p>Manage user accounts and permissions</p>
+                        </div>
+                        <div class="content-section">
+                            <div class="user-list">
+                                <div class="user-item">
+                                    <div class="user-avatar">
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                    <div class="user-info">
+                                        <h4>John Doe</h4>
+                                        <p>john.doe@example.com</p>
+                                    </div>
+                                    <div class="user-role">Admin</div>
+                                </div>
+                                <div class="user-item">
+                                    <div class="user-avatar">
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                    <div class="user-info">
+                                        <h4>Jane Smith</h4>
+                                        <p>jane.smith@example.com</p>
+                                    </div>
+                                    <div class="user-role">User</div>
+                                </div>
+                                <div class="user-item">
+                                    <div class="user-avatar">
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                    <div class="user-info">
+                                        <h4>Mike Johnson</h4>
+                                        <p>mike.johnson@example.com</p>
+                                    </div>
+                                    <div class="user-role">User</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Settings Module -->
+                    <div class="module" id="settings">
+                        <div class="module-header">
+                            <h2>Settings</h2>
+                            <p>Configure application settings</p>
+                        </div>
+                        <div class="content-section">
+                            <div class="settings-form">
+                                <div class="form-group">
+                                    <label for="appName">Application Name</label>
+                                    <input type="text" id="appName" value="Modern Web App">
+                                </div>
+                                <div class="form-group">
+                                    <label for="theme">Theme</label>
+                                    <select id="theme">
+                                        <option value="light">Light</option>
+                                        <option value="dark">Dark</option>
+                                        <option value="auto">Auto</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>
+                                        <input type="checkbox" checked>
+                                        Enable notifications
+                                    </label>
+                                </div>
+                                <button class="btn btn-primary">Save Settings</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projects Module -->
+                    <div class="module" id="projects">
+                        <div class="module-header">
+                            <h2>Projects</h2>
+                            <p>Manage your projects and tasks</p>
+                        </div>
+                        <div class="content-section">
+                            <div class="projects-grid">
+                                <div class="project-card">
+                                    <h4>Website Redesign</h4>
+                                    <p>Complete redesign of company website</p>
+                                    <div class="project-status">In Progress</div>
+                                </div>
+                                <div class="project-card">
+                                    <h4>Mobile App</h4>
+                                    <p>Development of mobile application</p>
+                                    <div class="project-status">Planning</div>
+                                </div>
+                                <div class="project-card">
+                                    <h4>API Integration</h4>
+                                    <p>Third-party API integration</p>
+                                    <div class="project-status">Completed</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

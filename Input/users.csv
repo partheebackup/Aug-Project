@@ -1,0 +1,4 @@
+id,username,email,password,role,first_name,last_name,is_active,created_at,updated_at
+1,AGAdmin,parthipanvelusamy@gmail.com,Nithhee@5,admin,Parthipan,Velusamy,1,01-01-2025 10:00,01-01-2025 10:00
+2,Jiouser1,-,Jio@123,user,John,Smith,1,01-01-2025 10:00,01-01-2025 10:00
+3,Manik,akchayaaa@gmail.com,Jio@123,admin,Manik,Baasha,1,01-01-2025 10:00,01-01-2025 10:00

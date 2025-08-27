@@ -1,0 +1,12 @@
+id,plan_name,operator,category,price,validity_days,data_limit,talk_time,sms_count,description,status,created_at,updated_at
+1,1.5 gb/d,Jio,Base Plan,799,84,1.5GB,0,100,Base Plan Unlimited Calls + 1.5 gb/d,active,01-01-2025 10:00,01-01-2025 10:00
+2,2 gb/d,Jio,Base Plan,859,84,2GB/day,0,100,Base Plan Unlimited Calls + 2 gb/d,active,01-01-2025 10:00,01-01-2025 10:00
+3,JP 123,Jio,Base Plan,123,28,-,0,50,Base Plan Calls Only for Jio Phones,active,01-01-2025 10:00,01-01-2025 10:00
+4,3 gb/d,Jio,Base Plan,1199,84,3GB/day,0,100,Base Plan Unlimited Calls + 3 gb/d,active,01-01-2025 10:00,01-01-2025 10:00
+5,ISD Pack,Jio,Add-on,501,28,,427,,ISD ISD pack with Rs. 427 Wallet,active,01-01-2025 10:00,01-01-2025 10:00
+6,Global IR Pack 1,Jio,Add-on,1101,28,,933.9,,IR Pack wallet pack all countries,active,01-01-2025 10:00,01-01-2025 10:00
+7,Global IR Pack 2,Jio,Add-on,1102,28,,934.8,,IR Pack wallet pack all countries,active,01-01-2025 10:00,01-01-2025 10:00
+8,Sp. IR Pack 1,Jio,Add-on,2499,10,,0,,"IR Pack 100 min, 100 sms, 250 mb per day",active,01-01-2025 10:00,01-01-2025 10:00
+9,Data Add 15 gb,Jio,Add-on,195,90,,0,,Data Budget-friendly plan,active,01-01-2025 10:00,01-01-2025 10:00
+10,Data Add 30 gb,Jio,Add-on,219,30,,0,,IR Pack More Data,active,01-01-2025 10:00,01-01-2025 10:00
+11,Data Add 50 gb,Jio,Add-on,359,28,,0,,IR Pack More Data,active,01-01-2025 10:00,01-01-2025 10:00
